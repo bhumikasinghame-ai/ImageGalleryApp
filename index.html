@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, responsive image gallery with hover effects and captions.">
+  <title>Image Gallery | SnapSpace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="SnapSpace home"><span class="brand-mark">S</span><span>snapspace<span class="brand-dot">.</span></span></a>
+    <nav aria-label="Main navigation"><a class="active" href="#gallery">Gallery</a><a href="#about">About</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> A LITTLE INSPIRATION</div>
+      <h1>Moments worth<br><em>looking at.</em></h1>
+      <p>A collection of beautiful places, quiet details and little adventures.</p>
+      <a class="hero-link" href="#gallery">Explore the gallery <span>↓</span></a>
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+    </section>
+
+    <section class="gallery-section" id="gallery">
+      <div class="section-heading">
+        <div><div class="eyebrow">THE COLLECTION</div><h2>Visual stories</h2></div>
+        <span class="photo-count" id="photoCount">06 PHOTOS</span>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-card card-tall">
+          <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1000&q=85" alt="Mountain lake surrounded by green hills">
+          <figcaption><span class="number">01 / NATURE</span><strong>Still waters</strong><span class="caption-note">Where the world slows down</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=1000&q=85" alt="Starry night sky above a mountain landscape">
+          <figcaption><span class="number">02 / NIGHT</span><strong>Under the stars</strong><span class="caption-note">A sky full of stories</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=85" alt="Golden sunrise over a misty field">
+          <figcaption><span class="number">03 / SUNRISE</span><strong>Golden hour</strong><span class="caption-note">A new beginning</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=85" alt="Open road winding through a scenic landscape">
+          <figcaption><span class="number">04 / TRAVEL</span><strong>The long way</strong><span class="caption-note">Take the scenic route</span></figcaption>
+        </figure>
+        <figure class="gallery-card card-wide">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1400&q=85" alt="Sunlight filtering through a lush green forest">
+          <figcaption><span class="number">05 / FOREST</span><strong>Into the green</strong><span class="caption-note">Find your own quiet</span></figcaption>
+        </figure>
+        <figure class="gallery-card">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1000&q=85" alt="Soft pink flowers in bloom">
+          <figcaption><span class="number">06 / DETAILS</span><strong>Softly blooming</strong><span class="caption-note">Beauty in the little things</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <span class="about-star">✳</span>
+      <div><div class="eyebrow">A NOTE ABOUT THIS SPACE</div><h2>Keep looking.<br><em>Stay curious.</em></h2></div>
+      <p>SnapSpace is a simple place to collect visual inspiration. Hover over a photograph to discover its story.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">S</span><span>snapspace<span class="brand-dot">.</span></span></a><span>Made with curiosity · <span id="year"></span></span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
